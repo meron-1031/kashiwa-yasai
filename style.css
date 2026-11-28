@@ -1,119 +1,140 @@
-* {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+ *{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+ }
+
+ body{
+    background-color: #f7f1e6;
+
+    background-image:
+    /* うっすらチェック柄 */
+    repeating-conic-gradient(
+        rgba(190, 180, 155, 0.03) 0% 25%,
+        transparent 0% 50%
+    ),
+
+    /* 左上の柔らかい光 */
+    radial-gradient(
+        circle at 15% 20%,
+        rgba(210, 194, 153, 0.12) 0,
+        transparent 35%
+    ),
+
+    /* 右側の淡い緑 */
+    radial-gradient(
+        circle at 85% 75%,
+        rgba(190, 210, 165, 0.12) 0,
+        transparent 35%
+    ),
+
+    /* ベースのベージュ */
+    linear-gradient(
+        135deg,
+        #faf6ed,
+        #f1e8d8
+    );
+
+    background-size:
+        40px 40px,
+        auto,
+        auto,
+        auto;
+
+    background-attachment: fixed;
+
+    position: relative;
+    isolation: isolate;
 }
 
-body {
-    background: #F5F5F5;
-    color: #222;
-    font-family: "Yu Gothic", "Meiryo", sans-serif;
-}
+ .header {
+    background:#fff;
+    padding:30px 0;
 
-.header {
-    background: #fff;
-    padding: 30px 16px;
-}
+ }
 
-h1 {
+ h1{
     font-size: 20px;
     font-weight: bold;
     text-align: center;
-    color: #209A66;
+    color:#209A66;
     margin-bottom: 20px;
-}
+ }
 
-.header ul {
+ ul{
     display: flex;
     justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px 20px;
-}
+    column-gap: 20px;
+ }
 
-li {
+ li{
     list-style-type: none;
-    font-size: 18px;
-}
+    font-size: 20px;
+ }
 
-a {
-    text-decoration: none;
-    color: #000;
-}
+ a{
+   text-decoration: none;
+   color: #000;
+ }
 
-a:hover {
-    text-decoration: underline;
-}
+ .hero{
+   max-width: 800px;
+   background: #429454;
+   padding: 50px;
+   margin: 0 auto;
+ }
 
-.hero {
-    max-width: 800px;
-    background: #429454;
-    padding: 50px;
-    margin: 0 auto;
-}
+ h2{
+   font-size: 36px;
+   font-weight: bold;
+   color: #fff;
+   margin-bottom: 20px;
+ }
 
-.hero h2 {
-    font-size: 36px;
-    font-weight: bold;
-    color: #fff;
-    margin-bottom: 20px;
-}
-
-.hero-description {
-    font-size: 18px;
-    color: #efefef;
-    margin-bottom: 20px;
-    line-height: 1.8;
-}
+ .hero-description{
+   font-size: 18px;
+   color:#efefef;
+   margin-bottom: 20px;
+ }
 
 .hero-anchor {
-    display: inline-block;
-    background: #173726;
-    color: #fff;
-    padding: 15px 20px;
-    border-radius: 4px;
+   display: inline-block;
+   background:#173726;
+   color:#fff;
+   padding: 20px;
 }
 
-.point {
-    max-width: 1100px;
-    margin: 70px auto;
-    padding: 0 20px;
+.point{
+   max-width: 800px;
+   margin: 70px auto;
 }
 
-h3 {
-    font-size: 25px;
-    font-weight: bold;
-    margin-bottom: 30px;
+h3{
+   font-size: 20px;
+   font-weight: bold;
+   margin-bottom: 30px;
 }
 
-.cards {
-    display: flex;
-    gap: 28px;
+.cards{
+   display: flex;
+   column-gap: 40px;
 }
 
-.card-item {
-    flex: 1;
-    min-width: 0;
-    background: #fff;
-    padding: 25px 20px;
+.card-item{
+   background: #fff;
+   padding: 30px 20px;
 }
 
-h4 {
-    font-size: 18px;
-    font-weight: bold;
-    margin-bottom: 20px;
+h4{
+   font-size:18px;
+   font-weight: bold;
+   margin-bottom: 20px;
 }
 
-.card-item img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    display: block;
-}
-
-.point-description {
-    font-size: 16px;
-    line-height: 1.8;
+.point-description{
+   font-size: 16px;
+   line-height: 1.8;
+     /* 付せんのデザイン */
     background-color: #C5E8A4;
     padding: 15px;
     margin-top: 20px;
@@ -133,135 +154,123 @@ h4 {
     transform: rotate(-3deg);
 }
 
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 35px 5%;
+    background: #f3f8f0;
+}
+
+/* 緑色のボタン */
+.footer-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    max-width: 1150px;
+    min-height: 72px;
+    padding: 20px;
+    background: #28694d;
+    color: #ffffff;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* マウスを合わせたとき */
+.footer-button:hover {
+    background: #1d503a;
+}
+
+/* 下の説明文 */
+.footer-description {
+    font-size: 14px;
+    color: #777777;
+    text-align: center;
+    margin: 0;
+}
+
+.card-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/* 農家さん紹介 */
 .farmer {
     padding: 50px 25px;
     background-color: #f3f1e9;
 }
 
 .farmer h3 {
-    max-width: 1100px;
-    margin: 0 auto 30px;
-    color: #000;
+    font-size: 25px;
+    margin-bottom: 30px;
+    color:#000000; 
 }
 
 .farmer-item {
-    max-width: 1100px;
-    margin: 0 auto 25px;
-    background-color: #fff;
+    background-color: #ffffff;
     padding: 25px;
     border-radius: 10px;
+    margin-bottom: 25px;
 }
 
 .farmer-item h2 {
     font-size: 26px;
     margin-bottom: 20px;
-    color: #000;
+    color: #000000;
 }
 
-.photo-placeholder {
-    min-height: 150px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 20px;
-    background: #f1f4ee;
-    color: #6b756b;
-    border: 1px dashed #9aaa91;
-    border-radius: 8px;
+.farmer-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 30px;
+}
+
+.farmer-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 30px;
 }
 
 .farmer-item p {
     font-size: 18px;
     line-height: 2;
-    margin-bottom: 10px;
-}
-
-.footer {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 18px;
-    padding: 35px 5%;
-    background: #f3f8f0;
-}
-
-.footer-button {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 90%;
-    max-width: 900px;
-    min-height: 72px;
-    padding: 20px;
-    background: #28694d;
-    color: #fff;
-    border-radius: 15px;
-    font-size: 18px;
-    font-weight: bold;
-    text-align: center;
-}
-
-.footer-button:hover {
-    background: #1d503a;
-}
-
-.footer-description {
-    font-size: 14px;
-    color: #777;
-    text-align: center;
-}
-
-.sns-links {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px 30px;
-    padding: 20px;
-    background: #fff;
-}
-
-.sns-links a {
-    color: #222;
-    font-size: 17px;
-    transition: 0.3s;
-}
-
-.sns-links a:hover {
-    color: #209A66;
-}
-
-.illustration-wrap {
-    text-align: center;
-    padding: 20px;
+    margin-bottom: 20px;
 }
 
 .yasai-illust {
     width: 180px;
-    max-width: 60%;
     height: auto;
     object-fit: contain;
 }
 
-@media (max-width: 760px) {
-    .hero {
-        padding: 35px 22px;
-    }
 
-    .hero h2 {
-        font-size: 28px;
-    }
+.sns-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 20px;
+  background: white;
+}
 
-    .cards {
-        flex-direction: column;
-    }
+.sns-links a {
+  color: #222;
+  text-decoration: none;
+  font-size: 20px;
+  transition: 0.3s;
+}
 
-    .card-item {
-        width: 100%;
-    }
-
-    .farmer-item h2 {
-        font-size: 21px;
-    }
+.sns-links a:hover {
+  color: #209A66;
+  text-decoration: underline;
 }
