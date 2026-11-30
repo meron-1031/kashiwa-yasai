@@ -286,13 +286,14 @@ h4{
     /* 野菜カードを1列にする */
     .cards {
         display: grid;
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 25px;
     }
 
     /* カードの大きさ */
     .card-item {
         width: 100%;
+        min-width: 0;
         padding: 25px 20px;
     }
 
