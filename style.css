@@ -85,16 +85,17 @@
  }
 
  h2{
-   font-size: 36px;
+   font-size: 40px;
    font-weight: bold;
    color: #fff;
-   margin-bottom: 20px;
+   margin-bottom: 25px;
  }
 
  .hero-description{
-   font-size: 18px;
+   font-size: 22px;
    color:#efefef;
-   margin-bottom: 20px;
+   line-height:1.6;
+   margin-bottom: 25px;
  }
 
 .hero-anchor {
