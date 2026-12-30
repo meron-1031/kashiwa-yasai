@@ -230,16 +230,10 @@ h4{
 
 .farmer-item img {
     width: 100%;
+    max-width: 800px;
     height: auto;
     display: block;
-    margin-bottom: 30px;
-}
-
-.farmer-item img {
-    width: 100%;
-    height: auto;
-    display: block;
-    margin-bottom: 30px;
+    margin: 0 auto 30px;
 }
 
 .farmer-item p {
